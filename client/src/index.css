@@ -1,0 +1,68 @@
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-weight: 400;
+  color: #1e293b;
+  background: #f7f8fc;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+
+/* Edit Task Button */
+.edit-button {
+    background: #eef2ff;
+    color: #4f46e5;
+    border: none;
+    padding: 9px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s ease;
+}
+
+.edit-button:hover {
+    background: #e0e7ff;
+}
+
+/* Description Field */
+.modal textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+.modal textarea:focus {
+    outline: none;
+    border-color: #4f46e5;
+}
+
+/* Disabled Buttons */
+.add-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

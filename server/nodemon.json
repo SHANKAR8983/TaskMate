@@ -1,0 +1,17 @@
+
+{
+    "watch": [
+        "server.js",
+        "config/**/*.js",
+        "models/**/*.js",
+        "controllers/**/*.js",
+        "routes/**/*.js"
+    ],
+    "ext": "js",
+    "ignore": [
+        "node_modules/**",
+        ".env",
+        "package-lock.json"
+    ],
+    "delay": 1000
+}
