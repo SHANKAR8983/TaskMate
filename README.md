@@ -329,3 +329,23 @@ including independent verification and outcomes, is available here:
 
 
 
+
+## 📸 Application Screenshots
+
+### 1. Main Dashboard
+![TaskMate Dashboard](client/src/screenshots/dashboard.png)
+
+### 2. Create Task
+![Create Task](client/src/screenshots/Create%20Task.png)
+
+### 3. Task Listing
+![Task Listing](client/src/screenshots/Task%20Listing.png)
+
+### 4. Update Task
+![Update Task](client/src/screenshots/update-task.png)
+
+
+
+
+
+
