@@ -314,3 +314,18 @@ GitHub: https://github.com/SHANKAR8983/TaskMate
 
 \*\*Purpose:\*\* Frigga Cloud – Software Developer Intern Technical Assessment
 
+
+
+## AI Development Tool – Code0
+
+Code0 VS Code Extension was used during the development of TaskMate
+for code understanding, React component development, API implementation,
+MongoDB integration, debugging, refactoring and testing.
+
+Detailed documentation of five major development activities,
+including independent verification and outcomes, is available here:
+
+[Code0 Development Experience](./CODE0_USAGE.md)
+
+
+
